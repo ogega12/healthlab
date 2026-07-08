@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "316689253793",
+    "project_id": "lionelandreasmessi19",
+    "storage_bucket": "lionelandreasmessi19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:316689253793:android:0130982b18cc647ebb77e0",
+        "android_client_info": {
+          "package_name": "com.deepseek.healthlab361"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALPkSZGG6cQSCb06XcQC0bszrELT9xxZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

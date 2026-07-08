@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Maasai-inspired Shield -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,18 C65,18 78,28 78,54 C78,80 65,90 54,90 C43,90 30,80 30,54 C30,28 43,18 54,18 Z" />
+    <!-- Red Medical Cross -->
+    <path
+        android:fillColor="#DE1E23"
+        android:pathData="M50,40 h 8 v 28 h -8 z M40,50 v 8 h 28 v -8 z" />
+    <!-- Subtle Geometric Accent -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M54,18 L58,22 L54,26 L50,22 Z M54,90 L58,86 L54,82 L50,86 Z" />
+</vector>
